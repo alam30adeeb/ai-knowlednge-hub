@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  # Add your services here
+  # Example:
+  # backend:
+  #   build: ./backend
+  #   ports:
+  #     - "5000:5000"
+  # frontend:
+  #   build: ./frontend
+  #   ports:
+  #     - "3000:3000"
